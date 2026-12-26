@@ -11,8 +11,8 @@ Analysis of 96,211 delivered orders from Olist, a Brazilian online marketplace (
 | Customers rarely return | Only 3% ordered more than once |
 | Late orders get much worse reviews | 2.27 stars late vs 4.29 on time; 62% vs 9% gave 1-2 stars |
 
-![Average review by delivery delay](images/delay_vs_review.png)
-![Monthly revenue](images/monthly_revenue.png)
+![Average review by delivery delay](delay_vs_review.png)
+![Monthly revenue](monthly_revenue.png)
 
 **Recommendation:** fix late deliveries in Rio de Janeiro first. It is the second-largest state by revenue, and 12.1% of its orders arrive late, against 6.8% overall.
 
