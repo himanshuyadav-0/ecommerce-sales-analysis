@@ -11,6 +11,11 @@ Analysis of 96,211 delivered orders from Olist, a Brazilian online marketplace (
 | Customers rarely return | Only 3% ordered more than once |
 | Late orders get much worse reviews | 2.27 stars late vs 4.29 on time; 62% vs 9% gave 1-2 stars |
 
+
+## Power BI Dashboard
+![E-commerce Sales Dashboard](powerbi_dashboard.png)
+
+
 ![Average review by delivery delay](delay_vs_review.png)
 ![Monthly revenue](monthly_revenue.png)
 
